@@ -1,4 +1,4 @@
-# Домашнее задание[ДЗ](https://github.com/Vasiliy05/devops-hometasks/wiki/01-introduction#%D0%94%D0%BE%D0%BC%D0%B0%D1%88%D0%BD%D0%B5%D0%B5-%D0%B7%D0%B0%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5)
+# Домашнее задание
 
 - Установить [VirtualBox](https://www.virtualbox.org/wiki/Downloads)
 - Установить [Vagrant](https://www.vagrantup.com/downloads.html)
