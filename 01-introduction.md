@@ -1,4 +1,4 @@
-# [Домашнее задание]
+# Домашнее задание
 
 - Установить [VirtualBox](https://www.virtualbox.org/wiki/Downloads)
 - Установить [Vagrant](https://www.vagrantup.com/downloads.html)
